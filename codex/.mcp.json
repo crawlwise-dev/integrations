@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "crawlwise": {
+      "type": "http",
+      "url": "https://crawlwise.dev/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

@@ -40,12 +40,17 @@ From a clone, `agy plugin install ./antigravity` does the same.
 
 ## Codex
 
-Clone this repository (`git clone https://github.com/crawlwise-dev/integrations.git`), then:
+This repository is also a Codex plugin marketplace (`.agents/plugins/marketplace.json`) with one
+plugin, `codex/`:
 
-1. Add the MCP server: copy `codex/config.toml` into `~/.codex/config.toml`, or into a trusted
-   project's `.codex/config.toml`.
-2. Add the skills: copy the folders in `codex/skills/` into `~/.agents/skills/` (all projects) or
-   into a repository's `.agents/skills/`.
+```sh
+codex plugin marketplace add crawlwise-dev/integrations
+codex plugin add crawlwise@crawlwise
+```
+
+The plugin adds the MCP server (`.mcp.json`) and the skills (`skills/`). Without plugins, copy
+`codex/config.toml` into `~/.codex/config.toml` and the folders in `codex/skills/` into
+`~/.agents/skills/`.
 
 ## Cursor
 

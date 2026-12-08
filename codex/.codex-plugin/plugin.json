@@ -1,0 +1,43 @@
+{
+  "name": "crawlwise",
+  "version": "1.0.0",
+  "description": "Run CrawlWise page scans and read reports over MCP, with skills that pick the next fix, apply a Fix Pack in your repository and verify fixes after a deploy.",
+  "author": {
+    "name": "CrawlWise",
+    "email": "contact@crawlwise.dev",
+    "url": "https://crawlwise.dev"
+  },
+  "homepage": "https://crawlwise.dev/guides/crawlwise-mcp-server",
+  "repository": "https://github.com/crawlwise-dev/integrations",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ai-readiness",
+    "crawler",
+    "mcp",
+    "audit"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CrawlWise",
+    "shortDescription": "SEO and AI-readiness audits over MCP",
+    "longDescription": "Scan pages or a whole site for 60 technical SEO, performance, accessibility and AI crawler checks, read the report, apply the Fix Pack in your repository and scan again after a deploy. The public server needs no account.",
+    "developerName": "CrawlWise",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://crawlwise.dev",
+    "supportURL": "https://crawlwise.dev/troubleshooting",
+    "privacyPolicyURL": "https://crawlwise.dev/privacy",
+    "termsOfServiceURL": "https://crawlwise.dev/terms",
+    "defaultPrompt": [
+      "Audit my site with CrawlWise and tell me the one fix that matters most"
+    ],
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "screenshots": []
+  }
+}
