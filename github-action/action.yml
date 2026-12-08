@@ -1,0 +1,74 @@
+name: CrawlWise AI-readiness check
+description: Scan a preview deploy with CrawlWise and fail the pull request when its technical SEO and AI-readiness score drops.
+author: ImagineIT
+branding:
+  icon: check-circle
+  color: blue
+
+inputs:
+  url:
+    description: Public URL of the preview deploy to scan.
+    required: true
+  pages:
+    description: Up to 2 extra same-host URLs to scan with it, one per line.
+    required: false
+    default: ""
+  baseline-url:
+    description: URL to compare with, usually the production page. Leave empty to check only min-score.
+    required: false
+    default: ""
+  min-score:
+    description: Fail when the preview scores below this (0-100).
+    required: false
+    default: "0"
+  max-drop:
+    description: With baseline-url, fail when the preview scores more than this many points below the baseline.
+    required: false
+    default: "5"
+  fail-on-new-failures:
+    description: With baseline-url, fail when a check fails on the preview but not on the baseline.
+    required: false
+    default: "true"
+  api-token:
+    description: Optional CrawlWise personal API token (store it as a secret); scans are then saved to your account.
+    required: false
+    default: ""
+  base-url:
+    description: CrawlWise address.
+    required: false
+    default: https://crawlwise.dev
+  timeout-seconds:
+    description: How long to wait for the scans.
+    required: false
+    default: "600"
+
+outputs:
+  score:
+    description: Score of the preview scan.
+    value: ${{ steps.scan.outputs.score }}
+  grade:
+    description: Grade of the preview scan.
+    value: ${{ steps.scan.outputs.grade }}
+  report-url:
+    description: Private report link of the preview scan.
+    value: ${{ steps.scan.outputs.report-url }}
+  baseline-score:
+    description: Score of the baseline scan, when baseline-url is set.
+    value: ${{ steps.scan.outputs.baseline-score }}
+
+runs:
+  using: composite
+  steps:
+    - id: scan
+      shell: bash
+      run: bash "${{ github.action_path }}/scan.sh"
+      env:
+        CW_URL: ${{ inputs.url }}
+        CW_PAGES: ${{ inputs.pages }}
+        CW_BASELINE_URL: ${{ inputs.baseline-url }}
+        CW_MIN_SCORE: ${{ inputs.min-score }}
+        CW_MAX_DROP: ${{ inputs.max-drop }}
+        CW_FAIL_ON_NEW_FAILURES: ${{ inputs.fail-on-new-failures }}
+        CW_API_TOKEN: ${{ inputs.api-token }}
+        CW_BASE_URL: ${{ inputs.base-url }}
+        CW_TIMEOUT_SECONDS: ${{ inputs.timeout-seconds }}

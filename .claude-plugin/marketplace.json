@@ -1,0 +1,15 @@
+{
+  "name": "crawlwise",
+  "description": "CrawlWise plugins for AI-readiness and technical SEO audits",
+  "owner": {
+    "name": "CrawlWise",
+    "url": "https://crawlwise.dev"
+  },
+  "plugins": [
+    {
+      "name": "crawlwise",
+      "source": "./claude-code",
+      "description": "Run CrawlWise page scans and read reports over MCP, with skills that pick the next fix, apply a Fix Pack in your repository and verify fixes after a deploy."
+    }
+  ]
+}

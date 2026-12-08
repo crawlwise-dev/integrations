@@ -1,0 +1,3 @@
+# Add to ~/.codex/config.toml (or a trusted project's .codex/config.toml).
+[mcp_servers.crawlwise]
+url = "https://crawlwise.dev/mcp"
