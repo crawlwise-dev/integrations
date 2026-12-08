@@ -1,0 +1,7 @@
+{
+  "name": "crawlwise",
+  "displayName": "CrawlWise",
+  "version": "1.0.0",
+  "description": "Run CrawlWise page scans and read reports over MCP, with skills that pick the next fix, apply a Fix Pack in your repository and verify fixes after a deploy.",
+  "logo": "assets/logo.svg"
+}

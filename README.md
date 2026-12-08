@@ -1,6 +1,6 @@
 # CrawlWise for coding agents
 
-Packages that connect Claude Code, Codex and Cursor to the public CrawlWise MCP server
+Packages that connect Claude Code, Antigravity, Codex and Cursor to the public CrawlWise MCP server
 (`https://crawlwise.dev/mcp`, no sign-in) and add the CrawlWise Agent Skills:
 
 | Skill | What it does |
@@ -27,6 +27,16 @@ claude plugin install crawlwise@crawlwise
 ```
 
 The plugin adds the MCP server (`.mcp.json`) and the skills (`skills/`).
+
+## Antigravity
+
+`antigravity/` is an Antigravity plugin with the MCP server (`mcp_config.json`) and the skills:
+
+```sh
+agy plugin install https://github.com/crawlwise-dev/integrations/tree/main/antigravity
+```
+
+From a clone, `agy plugin install ./antigravity` does the same.
 
 ## Codex
 

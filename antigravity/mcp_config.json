@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "crawlwise": {
+      "serverUrl": "https://crawlwise.dev/mcp"
+    }
+  }
+}
