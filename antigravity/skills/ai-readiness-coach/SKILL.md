@@ -10,7 +10,7 @@ one fix, help apply it, verify, repeat.
 
 ## 1. Pick the audit
 
-- One page or a few key pages (home, pricing, a product): run a page scan. It runs 60 checks
+- One page or a few key pages (home, pricing, a product): run a page scan. It runs 59 checks
   across crawler access, raw HTML versus the rendered page, structured data, `llms.txt`,
   Markdown, agent discovery, accessibility, trust and lab performance.
   - MCP: call `scan_page` on `https://crawlwise.dev/mcp` with `url` and up to two extra `pages`.
@@ -38,7 +38,7 @@ one fix, help apply it, verify, repeat.
 Order the failing and warning checks like this, and stop at the first match:
 
 1. Anything that caps the score (shown as a score cap) or blocks crawlers: `trust.https`,
-   `discovery.indexability`, `discovery.ai-bots`, `discovery.ai-bot-access`, `content.no-js`.
+   `discovery.indexability`, `discovery.ai-bots`, `content.no-js`.
 2. Failures with the highest weight.
 3. Fixes that one template change applies to many pages (site audit template clusters).
 4. Warnings with the highest weight.

@@ -1,6 +1,6 @@
 ---
 name: crawlwise-page-audit
-description: Run a CrawlWise AI-readiness scan (1–3 URLs, 60 checks) via the anonymous REST API and read the Markdown or JSON report.
+description: Run a CrawlWise AI-readiness scan (1–3 URLs, 59 checks) via the anonymous REST API and read the Markdown or JSON report.
 ---
 
 # CrawlWise AI-readiness scan skill
@@ -9,7 +9,7 @@ Use this skill when a user asks whether a public web page is reachable, readable
 
 ## When to use
 
-- Checking `robots.txt` vs WAF contradictions for AI bots (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-User`, `GPTBot`, `ClaudeBot`).
+- Checking `robots.txt` rules and AI policy conflicts for AI bots (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-User`, `GPTBot`, `ClaudeBot`).
 - Comparing raw HTTP HTML against Chromium-rendered DOM (`content.no-js`, `content.render-parity`).
 - Validating JSON-LD structured data, `llms.txt`, Markdown negotiation, WebMCP, ARD manifests, accessibility-tree names (`a11y.accessible-names`), passive security headers and single-visit lab performance diagnostics (`perf.lcp`, `perf.cls`, `perf.mobile-lab`).
 
