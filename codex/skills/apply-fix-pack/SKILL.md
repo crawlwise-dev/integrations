@@ -13,6 +13,12 @@ Use this skill inside the repository that builds the audited site.
   Fix Pack) and, for exact URLs, `GET https://crawlwise.dev/sa/{token}.json` or the CSV exports
   listed in the report.
 - Page scan: `GET https://crawlwise.dev/r/{token}.md`, or `get_scan_report` over MCP.
+- A report nobody has saved returns a teaser when you are not connected with an account: the
+  score, the two costliest issues without fixes and the names of the others, with a `locked`
+  object in JSON or a "Full report" section in Markdown. For the fixes and evidence, ask the user
+  to create a free account and save the report (the teaser has the sign-up link), or connect
+  CrawlWise with an account (`https://crawlwise.dev/mcp/account` or a personal API token), then
+  load the report again.
 - Note the report date and checkset version. If the report is older than the last deploy, run
   the `verify-fixes` skill first so you do not fix what is already fixed.
 

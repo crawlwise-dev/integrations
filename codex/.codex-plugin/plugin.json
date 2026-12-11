@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "CrawlWise",
     "shortDescription": "SEO and AI-readiness audits over MCP",
-    "longDescription": "Scan pages or a whole site for 60 technical SEO, performance, accessibility and AI crawler checks, read the report, apply the Fix Pack in your repository and scan again after a deploy. The public server needs no account.",
+    "longDescription": "Scan pages or a whole site for 60 technical SEO, performance, accessibility and AI crawler checks, read the report, apply the Fix Pack in your repository and scan again after a deploy. The public server scans without an account; the fixes need a free account.",
     "developerName": "CrawlWise",
     "category": "Developer Tools",
     "capabilities": [

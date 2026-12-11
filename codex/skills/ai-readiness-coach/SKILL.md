@@ -27,6 +27,12 @@ one fix, help apply it, verify, repeat.
   until the status is `done`, `blocked`, `incomplete`, `failed` or `timeout`, then read
   `https://crawlwise.dev/r/{token}.md`.
 - Site audit: read the Fix Pack at `https://crawlwise.dev/sa/{token}.md`.
+- A report nobody has saved returns a teaser when you are not connected with an account: the
+  score, the two costliest issues without fixes and the names of the others, with a `locked`
+  object in JSON or a "Full report" section in Markdown. For the fixes and evidence, ask the user
+  to create a free account and save the report (the teaser has the sign-up link), or connect
+  CrawlWise with an account (`https://crawlwise.dev/mcp/account` or a personal API token), then
+  load the report again.
 - `blocked` means a firewall or robots.txt stopped CrawlWiseBot. That is the first finding: if
   the owner wants AI crawlers in, they probably block those too. Point them to
   <https://crawlwise.dev/crawlwisebot>.

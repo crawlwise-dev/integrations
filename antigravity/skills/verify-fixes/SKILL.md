@@ -8,6 +8,11 @@ description: Check with CrawlWise whether fixes deployed to a website actually w
 Use this skill after the fixes are live on the public site. A scan of a staging or preview
 deploy works too if it is publicly reachable.
 
+A report nobody has saved returns a teaser when you are not connected with an account: the
+score, the two costliest issues and the names of the others, without passing checks. To compare
+every check, ask the user to save the report to a free account or connect CrawlWise with an
+account (`https://crawlwise.dev/mcp/account` or a personal API token) first.
+
 ## Page scans
 
 1. Get the earlier report: `GET https://crawlwise.dev/r/{token}.json` (or `get_scan_report`

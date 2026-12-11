@@ -81,8 +81,8 @@ if [ -n "$baseline_token" ] && [ "$status" = "done" ]; then
       problems+=("Score $score is more than $max_drop points below the baseline $baseline_score.")
     fi
     new_failures="$(jq -rn --slurpfile p "$work/preview.json" --slurpfile b "$work/baseline.json" \
-      '([$b[0].checks[] | select(.status == "fail") | .key]) as $old
-       | [$p[0].checks[] | select(.status == "fail") | .key | select(. as $k | $old | index($k) | not)] | unique | join(" ")')"
+      '([($b[0].checks // [])[] | select(.status == "fail") | .key]) as $old
+       | [($p[0].checks // [])[] | select(.status == "fail") | .key | select(. as $k | $old | index($k) | not)] | unique | join(" ")')"
     if [ -n "$new_failures" ] && [ "$fail_on_new" = "true" ]; then
       problems+=("Checks that fail on the preview but not on the baseline: $new_failures.")
     fi
